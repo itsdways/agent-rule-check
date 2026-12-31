@@ -26,3 +26,5 @@ Run the synthetic repository tests with `node --test`. MIT licensed.
 ## MCP resource capability check
 
 The [MCP resource diagnostic](mcp-resource-check/README.md) uses a synthetic stdio fixture and report comparison to test foreground/background tool and resource requests. It is a separate, standard-library Python tool, motivated by [Claude Code #121607](https://github.com/anthropics/claude-code/issues/121607). No live Claude reproduction is claimed.
+
+Try the verified, free browser version in the [Developer Diagnostics Lab](https://huggingface.co/spaces/itsdways/developer-diagnostics-lab).
