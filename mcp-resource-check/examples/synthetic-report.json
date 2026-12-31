@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "case": "background",
+      "status": "tool-ok-no-resource-read-observed",
+      "events": {
+        "initialize": {
+          "ok": 1,
+          "error": 0
+        },
+        "notifications/initialized": {
+          "ok": 1,
+          "error": 0
+        },
+        "tools/list": {
+          "ok": 1,
+          "error": 0
+        },
+        "tools/call": {
+          "ok": 1,
+          "error": 0
+        },
+        "resources/list": {
+          "ok": 1,
+          "error": 0
+        }
+      }
+    },
+    {
+      "case": "foreground",
+      "status": "read-observed",
+      "events": {
+        "initialize": {
+          "ok": 1,
+          "error": 0
+        },
+        "notifications/initialized": {
+          "ok": 1,
+          "error": 0
+        },
+        "tools/list": {
+          "ok": 1,
+          "error": 0
+        },
+        "tools/call": {
+          "ok": 1,
+          "error": 0
+        },
+        "resources/list": {
+          "ok": 1,
+          "error": 0
+        },
+        "resources/read": {
+          "ok": 1,
+          "error": 0
+        }
+      }
+    }
+  ],
+  "differential_observed": true,
+  "interpretation": "Foreground read succeeded, background tool succeeded, and no background resource read reached the fixture.",
+  "limitation": "Absence of a server request does not prove the client lacks capability; it may reflect model choice, configuration, or incomplete evidence. A successful resource read confirms a server response, not that an agent consumed it.",
+  "example_kind": "synthetic client intentionally omits background resources/read; not a real agent reproduction"
+}

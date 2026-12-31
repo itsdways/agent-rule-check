@@ -22,3 +22,7 @@ A [Dec 23 report](https://github.com/openai/codex/issues/70202) described an age
 This is an **after-the-fact check**, not a sandbox. It does not attribute edits, inspect diffs or print file contents, check ignored files, report previously committed changes, or inspect individual paths inside submodules. Git can examine file metadata and contents internally to determine status; the checker itself reads only Git's status output. It will not detect unauthorized reads, network activity, or modifications made and undone. Run it **before committing** and use an independently enforced sandbox where that matters.
 
 Run the synthetic repository tests with `node --test`. MIT licensed.
+
+## MCP resource capability check
+
+The [MCP resource diagnostic](mcp-resource-check/README.md) uses a synthetic stdio fixture and report comparison to test foreground/background tool and resource requests. It is a separate, standard-library Python tool, motivated by [Claude Code #121607](https://github.com/anthropics/claude-code/issues/121607). No live Claude reproduction is claimed.
